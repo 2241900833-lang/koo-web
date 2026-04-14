@@ -1,0 +1,18 @@
+0 verbose cli D:\Nodejs\node.exe D:\Nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v24.14.1
+3 silly config load:file:D:\Nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\projects\vocab-proto\.npmrc
+5 silly config load:file:C:\Users\Le'w'i's\.npmrc
+6 silly config load:file:D:\projects\vocab-proto\koo-website\koowebsite\%APPDATA%\npm\etc\npmrc
+7 verbose title npm config delete cache
+8 verbose argv "config" "delete" "cache"
+9 verbose logfile logs-max:10 dir:D:\projects\vocab-proto\koo-website\koowebsite\.npm-cache\_logs\2026-04-14T15_39_06_644Z-
+10 verbose logfile D:\projects\vocab-proto\koo-website\koowebsite\.npm-cache\_logs\2026-04-14T15_39_06_644Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd D:\projects\vocab-proto\koo-website\koowebsite
+13 verbose os Windows_NT 10.0.26200
+14 verbose node v24.14.1
+15 verbose npm  v11.11.0
+16 verbose exit 0
+17 info ok
